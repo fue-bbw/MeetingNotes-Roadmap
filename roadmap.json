@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-11T12:00:00Z",
+  "updated_at": "2026-12-11T12:20:12Z",
   "items": [
     {
       "id": "R-001",
@@ -171,11 +171,7 @@
       "status": "considering",
       "area": "Allgemein",
       "kind": "feature"
-    }
-{
-  "schema": 1,
-  "updated_at": "2026-12-11T12:20:12Z",
-  "items": [
+    },
     {
       "id": "R-025",
       "title": "Aufnahme-Funktion für Online-Meetings",
@@ -185,7 +181,5 @@
       "version": "0.9",
       "kind": "feature"
     }
-  ]
-}
   ]
 }
