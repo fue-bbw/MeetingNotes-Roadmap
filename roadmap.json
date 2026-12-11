@@ -172,5 +172,20 @@
       "area": "Allgemein",
       "kind": "feature"
     }
+{
+  "schema": 1,
+  "updated_at": "2026-12-11T12:20:12Z",
+  "items": [
+    {
+      "id": "R-025",
+      "title": "Aufnahme-Funktion für Online-Meetings",
+      "description": "Eine Möglichkeit, Online-Meetings wie z. B. in BigBlueButton, MS Teams, Zoom etc. wäre toll.",
+      "status": "planned",
+      "area": "Aufnahme",
+      "version": "0.9",
+      "kind": "feature"
+    }
+  ]
+}
   ]
 }
