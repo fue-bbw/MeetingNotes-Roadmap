@@ -1,0 +1,176 @@
+{
+  "schema": 1,
+  "updated_at": "2026-12-11T12:00:00Z",
+  "items": [
+    {
+      "id": "R-001",
+      "title": "Arbeitsbereiche für Teams und Nutzergruppen",
+      "description": "Getrennte Daten je Arbeitsbereich: Besprechungen, Personen, Vokabular, Vorlagen und Aufgaben. Wechsel in der Kopfleiste, Sicherung je Arbeitsbereich.",
+      "status": "done",
+      "area": "Bibliothek",
+      "version": "0.8.4",
+      "kind": "feature"
+    },
+    {
+      "id": "R-002",
+      "title": "Ordner und Projekte in der Bibliothek",
+      "description": "Besprechungen in Ordner und Projekte sortieren, bis zu drei Ebenen, Projekte mit Beschreibung und Abschluss.",
+      "status": "done",
+      "area": "Bibliothek",
+      "version": "0.8.4",
+      "kind": "feature"
+    },
+    {
+      "id": "R-003",
+      "title": "Rückmeldung und Roadmap in der App",
+      "description": "Fehler, Ideen und Fragen per E-Mail-Entwurf oder als Datei melden; die Roadmap zeigt, was geplant ist und umgesetzt wird.",
+      "status": "done",
+      "area": "Allgemein",
+      "version": "0.8.4",
+      "kind": "feature"
+    },
+    {
+      "id": "R-004",
+      "title": "Farbdesign, Schrift und Logo einstellbar",
+      "description": "Farbschema, Schriftart und eigenes Logo in den Einstellungen wählen, mit Kontrastprüfung.",
+      "status": "done",
+      "area": "Darstellung",
+      "version": "0.8.4",
+      "kind": "feature"
+    },
+    {
+      "id": "R-005",
+      "title": "Pseudonymisierung vor dem Senden an eine KI",
+      "description": "Namen, Orte, Kontaktdaten und Nummern werden durch Platzhalter ersetzt, bevor ein Text an eine KI geht.",
+      "status": "done",
+      "area": "Datenschutz",
+      "version": "0.8.3",
+      "kind": "feature"
+    },
+    {
+      "id": "R-006",
+      "title": "Sicherung und Wiederherstellung",
+      "description": "Alle Daten als ZIP-Datei mit lesbarer Fassung sichern und wiederherstellen.",
+      "status": "done",
+      "area": "Sicherung",
+      "version": "0.8.3",
+      "kind": "feature"
+    },
+    {
+      "id": "R-007",
+      "title": "Export als Word, PDF und HTML",
+      "description": "Transkripte, Zusammenfassungen und Aufgaben als barrierearmes Dokument speichern.",
+      "status": "done",
+      "area": "Export",
+      "version": "0.8.2",
+      "kind": "feature"
+    },
+    {
+      "id": "R-008",
+      "title": "Live-Aufnahme mit Mikrofon und Systemton",
+      "description": "Live-Text während der Aufnahme, Notizen und Markierungen, Wiederherstellung nach einem Absturz.",
+      "status": "done",
+      "area": "Aufnahme",
+      "version": "0.8.0",
+      "kind": "feature"
+    },
+    {
+      "id": "R-010",
+      "title": "Volltextsuche über alle Besprechungen",
+      "description": "Transkripte, Zusammenfassungen, Notizen und Aufgaben durchsuchen.",
+      "status": "planned",
+      "area": "Bibliothek",
+      "version": "0.9",
+      "kind": "feature"
+    },
+    {
+      "id": "R-011",
+      "title": "Verschlüsselung der Daten",
+      "description": "Datenbank und Aufnahmen verschlüsselt auf dem Datenträger ablegen.",
+      "status": "planned",
+      "area": "Datenschutz",
+      "version": "0.9",
+      "kind": "feature"
+    },
+    {
+      "id": "R-012",
+      "title": "Untertitel und Datenexporte (SRT, VTT, JSON)",
+      "description": "Transkripte als Untertitel-Datei oder strukturierte Daten ausgeben.",
+      "status": "planned",
+      "area": "Export",
+      "version": "0.9",
+      "kind": "feature"
+    },
+    {
+      "id": "R-013",
+      "title": "Analyse-Reiter",
+      "description": "Redeanteile, Gesprächsverlauf und Themen einer Besprechung im Überblick.",
+      "status": "planned",
+      "area": "Auswertung",
+      "version": "0.9",
+      "kind": "feature"
+    },
+    {
+      "id": "R-014",
+      "title": "Barrierefreiheitsprüfung und Startpaket",
+      "description": "Vollständige Prüfung nach WCAG 2.2 AA und ein Startpaket mit Modellen für die Verteilung.",
+      "status": "in_progress",
+      "area": "Allgemein",
+      "version": "0.9",
+      "kind": "improvement"
+    },
+    {
+      "id": "R-015",
+      "title": "Verarbeitung über Nacht",
+      "description": "Lange Aufnahmen und mehrere Dateien gesammelt verarbeiten, wenn der Rechner nicht gebraucht wird.",
+      "status": "considering",
+      "area": "Verarbeitung",
+      "kind": "feature"
+    },
+    {
+      "id": "R-016",
+      "title": "Schnellere Erkennung mit NVIDIA-Grafikkarten (CUDA)",
+      "status": "considering",
+      "area": "Leistung",
+      "kind": "improvement"
+    },
+    {
+      "id": "R-020",
+      "title": "Stimmprofile für bekannte Personen",
+      "description": "Wiederkehrende Personen automatisch erkennen, nur mit Einwilligung.",
+      "status": "considering",
+      "area": "Sprechererkennung",
+      "kind": "feature"
+    },
+    {
+      "id": "R-021",
+      "title": "„Frag die Besprechung“",
+      "description": "Fragen an eine Besprechung stellen und Antworten mit Belegstellen erhalten.",
+      "status": "considering",
+      "area": "Zusammenfassung",
+      "kind": "feature"
+    },
+    {
+      "id": "R-022",
+      "title": "Besprechungsserien",
+      "description": "Wiederkehrende Termine verbinden, offene Aufgaben in die nächste Sitzung übernehmen.",
+      "status": "considering",
+      "area": "Bibliothek",
+      "kind": "feature"
+    },
+    {
+      "id": "R-023",
+      "title": "Aufgaben an Microsoft To Do oder Planner übergeben",
+      "status": "considering",
+      "area": "Aufgaben",
+      "kind": "feature"
+    },
+    {
+      "id": "R-024",
+      "title": "Version für macOS",
+      "status": "considering",
+      "area": "Allgemein",
+      "kind": "feature"
+    }
+  ]
+}
